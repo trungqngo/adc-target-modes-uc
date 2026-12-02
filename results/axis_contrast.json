@@ -1,0 +1,21 @@
+{
+ "n_targets": 12,
+ "replicated_genotype_axis": [
+  "HER2",
+  "MSLN",
+  "STEAP1"
+ ],
+ "replicated_phenotype_axis": [
+  "CDON",
+  "DCLK1",
+  "DLL3",
+  "GPC2",
+  "STEAP1"
+ ],
+ "dropped_from_centroid": [
+  "ERBB2",
+  "NECTIN4",
+  "SEZ6",
+  "TACSTD2"
+ ]
+}

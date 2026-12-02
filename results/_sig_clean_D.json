@@ -1,0 +1,96 @@
+{
+ "up": [
+  "DAND5",
+  "CCNE2",
+  "PHF19",
+  "WDR34",
+  "DONSON",
+  "ZMYND10",
+  "NUTM1",
+  "C9orf40",
+  "CXorf49B",
+  "ENHO",
+  "RTN3",
+  "WDR76",
+  "SYT12",
+  "ANXA3",
+  "IQCC",
+  "OXCT1",
+  "MTAP",
+  "ABHD8",
+  "OPTN",
+  "MIR31HG",
+  "LINC01124",
+  "DNM1",
+  "CAMK2N2",
+  "SECTM1",
+  "HTR1D"
+ ],
+ "dn": [
+  "ACADSB",
+  "PARPBP",
+  "VPS36",
+  "GPX2",
+  "OAT",
+  "TMTC3",
+  "ORC6",
+  "VWA8",
+  "CD320",
+  "RPS2",
+  "NDUFA4L2",
+  "BTG2",
+  "EPHX2",
+  "HOXC13",
+  "ADAMTS20",
+  "HOGA1",
+  "CLDN11",
+  "UGT1A10",
+  "HOXC4",
+  "ZNF518B",
+  "RRM2B",
+  "WDR72",
+  "NOTCH1",
+  "ZNF385A",
+  "FSTL4"
+ ],
+ "validation": {
+  "TCGA": {
+   "n": 398,
+   "n_co": 67,
+   "beta": 1.3599398190439176,
+   "ci": [
+    1.1736438360181443,
+    1.546235802069691
+   ],
+   "p": 7.73709680389916e-38,
+   "auc": 0.8677458628308609,
+   "cors": {
+    "Urothelial_luminal": -0.44334744603084747,
+    "Basal_squamous": 0.08558231197136254,
+    "Pan-F-TBRS (CAF TGFb)": 0.2188526817155744,
+    "prolif": 0.4160410861993623
+   },
+   "ne_pct": 0.7989949748743719,
+   "n_ne": 6
+  },
+  "IMvigor210": {
+   "n": 341,
+   "n_co": 25,
+   "beta": 0.9883221394530659,
+   "ci": [
+    0.6427057685525075,
+    1.3339385103536243
+   ],
+   "p": 3.917733537691489e-08,
+   "auc": 0.7532911392405064,
+   "cors": {
+    "Urothelial_luminal": -0.24180460623824965,
+    "Basal_squamous": -0.13098205233140484,
+    "Pan-F-TBRS (CAF TGFb)": 0.06855822441925612,
+    "prolif": 0.33499612590940053
+   },
+   "ne_pct": 0.841642228739003,
+   "n_ne": 6
+  }
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "TCGA": {
+  "specificity": {
+   "Pan-F-TBRS (CAF TGFb)": [
+    0.27,
+    0.17,
+    0.37
+   ],
+   "HALLMARK_ANGIOGENESIS": [
+    0.24,
+    0.14,
+    0.34
+   ],
+   "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION": [
+    0.32,
+    0.22,
+    0.41
+   ],
+   "HALLMARK_INTERFERON_GAMMA_RESPONSE": [
+    0.37,
+    0.29,
+    0.45
+   ],
+   "HALLMARK_INFLAMMATORY_RESPONSE": [
+    0.37,
+    0.29,
+    0.44
+   ],
+   "CD8_Teff (Mariathasan)": [
+    0.32,
+    0.23,
+    0.41
+   ],
+   "HALLMARK_TNFA_SIGNALING_VIA_NFKB": [
+    0.32,
+    0.24,
+    0.4
+   ],
+   "EPITHELIAL proxy": [
+    -0.0,
+    -0.1,
+    0.09
+   ]
+  },
+  "ladder": {
+   "NECTIN4": {
+    "M1": -0.29,
+    "M2": -0.22,
+    "M3": -0.21,
+    "M4": -0.21,
+    "M4_lo": -0.29,
+    "M4_hi": -0.13,
+    "p": 1.2977295107782223e-06,
+    "keep_pct": 100.0
+   },
+   "TROP2": {
+    "M1": -0.16,
+    "M2": -0.06,
+    "M3": -0.05,
+    "M4": -0.05,
+    "M4_lo": -0.13,
+    "M4_hi": 0.03,
+    "p": 0.2571284383416969,
+    "keep_pct": 100.0
+   },
+   "SEZ6": {
+    "M1": 0.02,
+    "M2": 0.06,
+    "M3": 0.08,
+    "M4": 0.08,
+    "M4_lo": 0.0,
+    "M4_hi": 0.15,
+    "p": 0.0409405933196123,
+    "keep_pct": 100.0
+   },
+   "DLL3": {
+    "M1": 0.05,
+    "M2": -0.08,
+    "M3": -0.09,
+    "M4": -0.09,
+    "M4_lo": -0.2,
+    "M4_hi": 0.01,
+    "p": 0.07806542637068561,
+    "keep_pct": 100.0
+   }
+  }
+ },
+ "IMvigor210": {
+  "specificity": {
+   "Pan-F-TBRS (CAF TGFb)": [
+    0.2,
+    0.09,
+    0.3
+   ],
+   "HALLMARK_ANGIOGENESIS": [
+    0.3,
+    0.2,
+    0.4
+   ],
+   "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION": [
+    0.3,
+    0.21,
+    0.4
+   ],
+   "HALLMARK_INTERFERON_GAMMA_RESPONSE": [
+    0.47,
+    0.37,
+    0.56
+   ],
+   "HALLMARK_INFLAMMATORY_RESPONSE": [
+    0.5,
+    0.41,
+    0.58
+   ],
+   "CD8_Teff (Mariathasan)": [
+    0.4,
+    0.3,
+    0.5
+   ],
+   "HALLMARK_TNFA_SIGNALING_VIA_NFKB": [
+    0.32,
+    0.23,
+    0.41
+   ],
+   "EPITHELIAL proxy": [
+    -0.08,
+    -0.18,
+    0.02
+   ]
+  },
+  "ladder": {
+   "NECTIN4": {
+    "M1": -0.23,
+    "M2": -0.31,
+    "M3": -0.27,
+    "M4": -0.25,
+    "M4_lo": -0.34,
+    "M4_hi": -0.16,
+    "p": 1.824891184656819e-07,
+    "keep_pct": 93.0
+   },
+   "TROP2": {
+    "M1": -0.09,
+    "M2": -0.12,
+    "M3": -0.08,
+    "M4": -0.04,
+    "M4_lo": -0.13,
+    "M4_hi": 0.05,
+    "p": 0.38529638029040364,
+    "keep_pct": 50.0
+   },
+   "SEZ6": {
+    "M1": 0.06,
+    "M2": 0.01,
+    "M3": 0.0,
+    "M4": -0.01,
+    "M4_lo": -0.09,
+    "M4_hi": 0.08,
+    "p": 0.9040396458186165,
+    "keep_pct": NaN
+   },
+   "DLL3": {
+    "M1": 0.08,
+    "M2": -0.03,
+    "M3": -0.02,
+    "M4": -0.02,
+    "M4_lo": -0.13,
+    "M4_hi": 0.08,
+    "p": 0.6575668640964966,
+    "keep_pct": 100.0
+   }
+  }
+ }
+}

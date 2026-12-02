@@ -1,0 +1,46 @@
+{
+ "TCGA": {
+  "n_genes": 853,
+  "n_changed": 2,
+  "n_common": 408,
+  "ne_old": [
+   "TCGA-BL-A3JM-01",
+   "TCGA-BT-A2LA-01",
+   "TCGA-C4-A0EZ-01",
+   "TCGA-DK-AA6W-01",
+   "TCGA-G2-A2EL-01",
+   "TCGA-XF-AAN7-01"
+  ],
+  "ne_new": [
+   "TCGA-BL-A3JM-01",
+   "TCGA-BT-A2LA-01",
+   "TCGA-C4-A0EZ-01",
+   "TCGA-DK-AA6W-01",
+   "TCGA-G2-A2EL-01",
+   "TCGA-XF-AAN7-01"
+  ],
+  "ne_overlap": 6
+ },
+ "IMvigor210": {
+  "n_genes": 845,
+  "n_changed": 3,
+  "n_common": 347,
+  "ne_old": [
+   "10051",
+   "10079",
+   "10101",
+   "10155",
+   "10210",
+   "10363"
+  ],
+  "ne_new": [
+   "10051",
+   "10079",
+   "10101",
+   "10155",
+   "10210",
+   "10363"
+  ],
+  "ne_overlap": 6
+ }
+}

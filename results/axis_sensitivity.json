@@ -1,0 +1,220 @@
+{
+ "rows": [
+  {
+   "cohort": "TCGA",
+   "target": "NECTIN4",
+   "axis": "A thang 50 gen (b\u00e0i)",
+   "beta": -0.21,
+   "lo": -0.3,
+   "hi": -0.12,
+   "p": 1.288801962820178e-05
+  },
+  {
+   "cohort": "TCGA",
+   "target": "NECTIN4",
+   "axis": "B t\u00e2m NE-like, b\u1ecf gen \u0111\u00edch",
+   "beta": -0.47,
+   "lo": -0.56,
+   "hi": -0.37,
+   "p": 1.2623468094847517e-19
+  },
+  {
+   "cohort": "TCGA",
+   "target": "NECTIN4",
+   "axis": "C d\u1ea5u \u1ea5n NE cu\u1ed1i",
+   "beta": -0.11,
+   "lo": -0.21,
+   "hi": 0.0,
+   "p": 0.05057812917331612
+  },
+  {
+   "cohort": "TCGA",
+   "target": "TROP2",
+   "axis": "A thang 50 gen (b\u00e0i)",
+   "beta": -0.05,
+   "lo": -0.14,
+   "hi": 0.05,
+   "p": 0.3525546521746005
+  },
+  {
+   "cohort": "TCGA",
+   "target": "TROP2",
+   "axis": "B t\u00e2m NE-like, b\u1ecf gen \u0111\u00edch",
+   "beta": -0.55,
+   "lo": -0.64,
+   "hi": -0.45,
+   "p": 1.2624282220346872e-25
+  },
+  {
+   "cohort": "TCGA",
+   "target": "TROP2",
+   "axis": "C d\u1ea5u \u1ea5n NE cu\u1ed1i",
+   "beta": -0.13,
+   "lo": -0.24,
+   "hi": -0.03,
+   "p": 0.015874506822958337
+  },
+  {
+   "cohort": "TCGA",
+   "target": "SEZ6",
+   "axis": "A thang 50 gen (b\u00e0i)",
+   "beta": 0.08,
+   "lo": 0.0,
+   "hi": 0.15,
+   "p": 0.04063695036038446
+  },
+  {
+   "cohort": "TCGA",
+   "target": "SEZ6",
+   "axis": "B t\u00e2m NE-like, b\u1ecf gen \u0111\u00edch",
+   "beta": 0.17,
+   "lo": 0.09,
+   "hi": 0.25,
+   "p": 6.24430069907284e-05
+  },
+  {
+   "cohort": "TCGA",
+   "target": "SEZ6",
+   "axis": "C d\u1ea5u \u1ea5n NE cu\u1ed1i",
+   "beta": 0.28,
+   "lo": 0.2,
+   "hi": 0.36,
+   "p": 2.214484952902063e-11
+  },
+  {
+   "cohort": "TCGA",
+   "target": "DLL3",
+   "axis": "A thang 50 gen (b\u00e0i)",
+   "beta": -0.09,
+   "lo": -0.2,
+   "hi": 0.01,
+   "p": 0.07798974162063674
+  },
+  {
+   "cohort": "TCGA",
+   "target": "DLL3",
+   "axis": "B t\u00e2m NE-like, b\u1ecf gen \u0111\u00edch",
+   "beta": 0.39,
+   "lo": 0.28,
+   "hi": 0.5,
+   "p": 1.8100678583342183e-11
+  },
+  {
+   "cohort": "TCGA",
+   "target": "DLL3",
+   "axis": "C d\u1ea5u \u1ea5n NE cu\u1ed1i",
+   "beta": 0.21,
+   "lo": 0.1,
+   "hi": 0.32,
+   "p": 0.0003346717742412229
+  },
+  {
+   "cohort": "IMvigor210",
+   "target": "NECTIN4",
+   "axis": "A thang 50 gen (b\u00e0i)",
+   "beta": -0.27,
+   "lo": -0.37,
+   "hi": -0.17,
+   "p": 6.071274260579417e-08
+  },
+  {
+   "cohort": "IMvigor210",
+   "target": "NECTIN4",
+   "axis": "B t\u00e2m NE-like, b\u1ecf gen \u0111\u00edch",
+   "beta": -0.45,
+   "lo": -0.56,
+   "hi": -0.34,
+   "p": 7.511798363712402e-15
+  },
+  {
+   "cohort": "IMvigor210",
+   "target": "NECTIN4",
+   "axis": "C d\u1ea5u \u1ea5n NE cu\u1ed1i",
+   "beta": -0.08,
+   "lo": -0.18,
+   "hi": 0.02,
+   "p": 0.10879526014093341
+  },
+  {
+   "cohort": "IMvigor210",
+   "target": "TROP2",
+   "axis": "A thang 50 gen (b\u00e0i)",
+   "beta": -0.08,
+   "lo": -0.18,
+   "hi": 0.03,
+   "p": 0.147931856113472
+  },
+  {
+   "cohort": "IMvigor210",
+   "target": "TROP2",
+   "axis": "B t\u00e2m NE-like, b\u1ecf gen \u0111\u00edch",
+   "beta": -0.48,
+   "lo": -0.59,
+   "hi": -0.37,
+   "p": 1.4441185710951765e-15
+  },
+  {
+   "cohort": "IMvigor210",
+   "target": "TROP2",
+   "axis": "C d\u1ea5u \u1ea5n NE cu\u1ed1i",
+   "beta": -0.06,
+   "lo": -0.17,
+   "hi": 0.04,
+   "p": 0.23249664982815063
+  },
+  {
+   "cohort": "IMvigor210",
+   "target": "SEZ6",
+   "axis": "A thang 50 gen (b\u00e0i)",
+   "beta": 0.0,
+   "lo": -0.08,
+   "hi": 0.08,
+   "p": 0.9959839152867684
+  },
+  {
+   "cohort": "IMvigor210",
+   "target": "SEZ6",
+   "axis": "B t\u00e2m NE-like, b\u1ecf gen \u0111\u00edch",
+   "beta": 0.11,
+   "lo": 0.01,
+   "hi": 0.21,
+   "p": 0.025313210607067423
+  },
+  {
+   "cohort": "IMvigor210",
+   "target": "SEZ6",
+   "axis": "C d\u1ea5u \u1ea5n NE cu\u1ed1i",
+   "beta": 0.13,
+   "lo": 0.05,
+   "hi": 0.21,
+   "p": 0.002396842669500866
+  },
+  {
+   "cohort": "IMvigor210",
+   "target": "DLL3",
+   "axis": "A thang 50 gen (b\u00e0i)",
+   "beta": -0.02,
+   "lo": -0.13,
+   "hi": 0.08,
+   "p": 0.6781098652136
+  },
+  {
+   "cohort": "IMvigor210",
+   "target": "DLL3",
+   "axis": "B t\u00e2m NE-like, b\u1ecf gen \u0111\u00edch",
+   "beta": 0.37,
+   "lo": 0.25,
+   "hi": 0.49,
+   "p": 2.8153214882203213e-09
+  },
+  {
+   "cohort": "IMvigor210",
+   "target": "DLL3",
+   "axis": "C d\u1ea5u \u1ea5n NE cu\u1ed1i",
+   "beta": 0.23,
+   "lo": 0.13,
+   "hi": 0.34,
+   "p": 1.6392478831885053e-05
+  }
+ ]
+}
